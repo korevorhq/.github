@@ -2,14 +2,15 @@
 <title id="t">Korevor</title>
 <desc id="d">Korevor wordmark with the K mark in a gold ring. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes.</desc>
 <style>
-.drift{animation:drift 16s ease-in-out infinite alternate}
-.spin{transform-origin:168px 150px;animation:spin 28s linear infinite}
-.glint{animation:glint 9s ease-in-out infinite}
-.aura{animation:aura 20s ease-in-out infinite alternate}
-@keyframes drift{from{transform:translateX(-45px)}to{transform:translateX(45px)}}
+/* Plays once in under five seconds and lands on the still picture, so nothing jumps at the end. */
+.drift{animation:drift 4.8s ease-out}
+.spin{transform-origin:168px 150px;animation:spin 4.8s ease-in-out}
+.glint{animation:glint 4.8s ease-in-out}
+.aura{animation:aura 4.8s ease-out}
+@keyframes drift{from{transform:translateX(-45px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes glint{0%{transform:translateX(0);opacity:0}10%{opacity:1}55%{transform:translateX(790px);opacity:1}65%,100%{transform:translateX(790px);opacity:0}}
-@keyframes aura{from{transform:translateX(0)}to{transform:translateX(-140px)}}
+@keyframes glint{0%{transform:translateX(0);opacity:0}10%{opacity:1}85%{transform:translateX(790px);opacity:1}100%{transform:translateX(790px);opacity:0}}
+@keyframes aura{from{transform:translateX(-140px)}}
 @media (prefers-reduced-motion:reduce){.drift,.spin,.glint,.aura{animation:none}}
 </style>
 <defs>
