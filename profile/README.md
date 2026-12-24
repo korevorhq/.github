@@ -1,8 +1,8 @@
 <a href="https://korevor.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/korevorhq/.github/main/profile/assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/korevorhq/.github/main/profile/assets/header-light.svg">
-    <img alt="Korevor. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes." src="https://raw.githubusercontent.com/korevorhq/.github/main/profile/assets/header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img alt="Korevor. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes." src="assets/header-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -18,3 +18,9 @@ Most work starts with one of these. After that, you have one team that already k
 **[Book an intro call](https://korevor.com/book)** &nbsp;·&nbsp; [See what we do](https://korevor.com/solutions) &nbsp;·&nbsp; [korevor.com](https://korevor.com)
 
 <sub>Stack: Python, FastAPI, React, Vite, TypeScript, Tailwind, Supabase, Cloudflare, DigitalOcean</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
+  <img alt="A gold snake eating the squares that spell KOREVOR." src="assets/snake-dark.svg" width="100%">
+</picture>
