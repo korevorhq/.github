@@ -1,8 +1,8 @@
 <a href="https://korevor.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="Korevor. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes." src="assets/header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://korevor.com/assets/github/header-dark-f6221901.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://korevor.com/assets/github/header-light-3502c467.svg">
+    <img alt="Korevor. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes." src="https://korevor.com/assets/github/header-dark-f6221901.svg" width="100%">
   </picture>
 </a>
 
@@ -20,7 +20,7 @@ Most work starts with one of these. After that, you have one team that already k
 <sub>Stack: Python, FastAPI, React, Vite, TypeScript, Tailwind, Supabase, Cloudflare, DigitalOcean</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg">
-  <img alt="A gold snake eating the squares that spell KOREVOR." src="assets/snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://korevor.com/assets/github/snake-dark-609ccee5.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://korevor.com/assets/github/snake-light-7b4d2474.svg">
+  <img alt="A gold snake eating the squares that spell KOREVOR." src="https://korevor.com/assets/github/snake-dark-609ccee5.svg" width="100%">
 </picture>
