@@ -1,19 +1,21 @@
 <a href="https://korevor.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://korevor.com/assets/github/header-dark-f6221901.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://korevor.com/assets/github/header-light-3502c467.svg">
-    <img alt="Korevor. Built. Found. Fixed. Websites, Custom AI Software, SEO and ADA Fixes." src="https://korevor.com/assets/github/header-dark-f6221901.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://korevor.com/assets/github/header-dark-e448b062.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://korevor.com/assets/github/header-light-610e218d.svg">
+    <img alt="Korevor. The software your business is missing. Custom software, automation, websites and Google Ads." src="https://korevor.com/assets/github/header-dark-e448b062.svg" width="100%">
   </picture>
 </a>
 
-We build websites and AI software for small businesses, set them up for Google search, make them easy for AI answers to read and quote, clean up hacked sites, and fix ADA issues.
+We build custom software and automation for businesses: internal tools, CRMs, client portals and connections between the programs they already use, plus websites, online booking and Google Ads.
 
-| Built | Found | Fixed |
-| --- | --- | --- |
-| Websites | SEO | Malware cleanup |
-| Custom AI software and integration | AI search | ADA accessibility |
+| What we build and run | For a website you already have |
+| --- | --- |
+| Custom software and automation | SEO |
+| AI for one specific job | AI search |
+| Websites and online booking | Malware cleanup |
+| Google Ads | ADA accessibility |
 
-Most work starts with one of these. After that, you have one team that already knows your setup, and new work comes one agreed job at a time.
+Work usually starts with the one job that wastes the most time. Every job is scoped and agreed in writing before it is built, and the next one gets its own plan.
 
 **[Book an intro call](https://korevor.com/book)** &nbsp;·&nbsp; [See what we do](https://korevor.com/solutions) &nbsp;·&nbsp; [korevor.com](https://korevor.com)
 
